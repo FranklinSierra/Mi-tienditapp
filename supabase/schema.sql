@@ -70,7 +70,7 @@ create or replace function public._check_pin(p_pin text)
 returns boolean
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   ok boolean;
@@ -86,7 +86,7 @@ create or replace function public.verify_pin(p_pin text)
 returns boolean
 language sql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
   select public._check_pin(p_pin);
 $$;
@@ -95,7 +95,7 @@ create or replace function public.set_pin(p_old_pin text, p_new_pin text)
 returns boolean
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 begin
   if exists (select 1 from public.owner_config where id = 1) then
@@ -114,7 +114,7 @@ create or replace function public.add_item(p_pin text, p_name text, p_price int,
 returns public.items
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   row public.items;
@@ -133,7 +133,7 @@ create or replace function public.update_item(p_pin text, p_id uuid, p_name text
 returns public.items
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   row public.items;
@@ -157,7 +157,7 @@ create or replace function public.delete_item(p_pin text, p_id uuid)
 returns void
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 begin
   if not public._check_pin(p_pin) then
@@ -173,7 +173,7 @@ create or replace function public.import_items(p_pin text, p_rows jsonb)
 returns jsonb
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   r jsonb;
