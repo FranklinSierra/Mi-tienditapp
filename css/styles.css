@@ -10,6 +10,9 @@
 :root[data-theme="dark"]{
   --bg:#0e141c; --card:#17202c; --ink:#eaf0f7; --muted:#97a6b8; --line:#273445;
   --accent:#7aa2ff; --accent-ink:#0b1630; --tag:#ffd23f; --tag-ink:#2a2000; --ok:#5fcf8e; --danger:#ff8b82; color-scheme:dark;}
+/* Netlify inyecta este iframe flotante en el plan gratuito; tapaba los botones
+   de "Precios"/"Pendientes" en la parte inferior de la pantalla. */
+#nl-badge-frame{display:none!important}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.35;-webkit-tap-highlight-color:transparent}
