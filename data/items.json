@@ -1,0 +1,2126 @@
+[
+  {
+    "name": "Papas margarita pequeñas",
+    "price": 2800,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Papas margarita grandes",
+    "price": null,
+    "category": "Snacks",
+    "note": "pedir"
+  },
+  {
+    "name": "Papas rizadas pequeñas",
+    "price": 2500,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Doritos 80 g",
+    "price": 5400,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Doritos 43g",
+    "price": 2700,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Tostacos pequeños",
+    "price": 2300,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Maicitos pequeños",
+    "price": 2300,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "De todito pequeño",
+    "price": 3500,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Cheetos",
+    "price": 2200,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Boliquesos",
+    "price": 2200,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Rosquitas",
+    "price": 2000,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Palomitas",
+    "price": 2200,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Tostiempanadas",
+    "price": 1600,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Takis",
+    "price": 3800,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Chicharrón",
+    "price": 2200,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Cebollitas pequeñas",
+    "price": 3000,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Pachas",
+    "price": 2700,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Gudis",
+    "price": 1500,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Trocipollos",
+    "price": 1300,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Papas pobres pequeñas",
+    "price": 1300,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Platanitos pobres",
+    "price": 1300,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Nescafe 10g",
+    "price": 400,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Caldo de gallina",
+    "price": 500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Leche klim 25g",
+    "price": 1600,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Milo 20g",
+    "price": 1000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Leche condensada pequeña",
+    "price": 1200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Colcafe 8g",
+    "price": 1700,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Papas pobres grandes",
+    "price": 2000,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Aceite pequeño",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Aceite mediano",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Aceite grande",
+    "price": 5200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Boka",
+    "price": 1000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Frutino",
+    "price": 1000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Suntea",
+    "price": 1600,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Panelada",
+    "price": 1500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Tarrito rojo",
+    "price": 3000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Servilletas",
+    "price": 2500,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Platos torta",
+    "price": 4800,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Platos de seco grande",
+    "price": 8800,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Platos de seco mediano",
+    "price": 7500,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Platos de sopa",
+    "price": null,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Servilletas de cocina",
+    "price": 2700,
+    "category": "Desechables",
+    "note": ""
+  },
+  {
+    "name": "Salchicha zenu",
+    "price": 6800,
+    "category": "Carnes frías",
+    "note": ""
+  },
+  {
+    "name": "Chocolate pastilla individual",
+    "price": 1000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Chocolote 125 g",
+    "price": 4800,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Panela",
+    "price": 3000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Sello rojo 10g",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Sello rojo 125g",
+    "price": 7500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Sello rojo 250g",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Mezclao",
+    "price": 500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Salsa de tomate san jorge",
+    "price": 1200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Salsa de tomate fruco",
+    "price": 1200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Salsa bbq fruco",
+    "price": 2400,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Salsa de soja",
+    "price": 3800,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Fideos doria 125g",
+    "price": 1300,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Fideos gavasa 125g",
+    "price": 1200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Spaghetti doria125g",
+    "price": 1300,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Macarron doria 250g",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Macarron doria 125g",
+    "price": 1300,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Macarron gavasa 125g",
+    "price": null,
+    "category": "Despensa",
+    "note": "por traer"
+  },
+  {
+    "name": "Salsa rosada fruco",
+    "price": 2200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Café de dedo nescafe",
+    "price": 400,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Colcafe de dedo",
+    "price": 400,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Huevos",
+    "price": 500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Sal",
+    "price": 1700,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Azúcar media",
+    "price": 1500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Completisimo gallina",
+    "price": 500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Chocolisto",
+    "price": 1000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Cerebril",
+    "price": 1500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Gelatina frutino",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Shampoo pantene pequeño",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo pantene mediano",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Tratamiento pantene pequeño",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Herbal essences",
+    "price": null,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Cepillos de dientes",
+    "price": 2600,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Papel higiénico familia megarrollo",
+    "price": 2500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Papel higiénico familia green",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Crema colgate 75ml",
+    "price": 4500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Crema fluocardent 50ml",
+    "price": 4800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Jabón le fragance",
+    "price": 2800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Jabón carey",
+    "price": 3800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo savital",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo savital tapa",
+    "price": 3800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Desodorante balance",
+    "price": 1500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo nutribela",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Tratamiento nutribela",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Acondicionador savital",
+    "price": null,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Keratina sedal",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Jabón protex",
+    "price": 4800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Nutribela acondicionador",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo alma",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Acondicionador alma",
+    "price": 1300,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Tratamiento alma",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Maquina de afeitar 3hojas",
+    "price": 3500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Maquina dorco",
+    "price": 1400,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Shampoo hs grande",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Desodorante lady",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Desodorante rexona papeleta",
+    "price": 1500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Jabón en polvo 3d 500g",
+    "price": 4500,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón en polvo fab 100g",
+    "price": 2000,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón en polvo 3d 125g",
+    "price": 2000,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón en polvo ariel 250g",
+    "price": 3000,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Pañales 4etapa",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Suavitel",
+    "price": 2200,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Toallas nosotras individual rosada",
+    "price": 700,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Toalla nosotras clasica paquete",
+    "price": null,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Toallas nosotras individual azul",
+    "price": 1000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Crema de dientes colgate pequeña",
+    "price": 2500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Quita manchas azulk",
+    "price": 5500,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón en polvo fab 225g",
+    "price": 3300,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón supremo 100g",
+    "price": 1500,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Super riel 200g",
+    "price": 2200,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón rey",
+    "price": 4200,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón barra dersa 350g",
+    "price": 4800,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón barra dersa mediano",
+    "price": 3800,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón axion",
+    "price": 1800,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Esponja dorada",
+    "price": 1200,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Esponja zabra",
+    "price": 400,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Jabón en barra coco",
+    "price": null,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Botella clorox",
+    "price": 2000,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Cloro ropa color bolsa",
+    "price": 2700,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Cloro normal bolsa",
+    "price": 1800,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Bolsa de basura mediana",
+    "price": 300,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Bolsa de basura industrial",
+    "price": 1200,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Bolsa de basura mediana (revisar 2)",
+    "price": 800,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Bolsa de basura manija",
+    "price": 300,
+    "category": "Aseo del hogar",
+    "note": ""
+  },
+  {
+    "name": "Vinagreta",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Crema de leche",
+    "price": 2000,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Pony malta personal vidrio",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Pony malta litro",
+    "price": 4500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Natumalta personal",
+    "price": 2800,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Natumalta pequeña",
+    "price": 1700,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Sporade personal",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Sporade litro",
+    "price": 5000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa pool 250ml",
+    "price": 1200,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Vive 100 grande",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Vive 100 pequeño",
+    "price": 2500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Poker en lata",
+    "price": 4000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Pony malta lata",
+    "price": 3500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Big cola personal",
+    "price": 1600,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua con gas personal",
+    "price": 2000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Jugo nectar botella",
+    "price": 3500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua natural pequeña",
+    "price": 1000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Suero gatorade",
+    "price": 5000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua con gas pequeña",
+    "price": 1200,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua natural litro ara",
+    "price": 2000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua natural litro cielo",
+    "price": 2500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Jugo hit 500ml",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Salsa negra",
+    "price": 2800,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Leche litro",
+    "price": 4300,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Leche mediana",
+    "price": 2000,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa postobon 1.25 plastico",
+    "price": 4000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gatorade personal",
+    "price": 4500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa pepsi 1.75",
+    "price": 5000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa postobon 1.75",
+    "price": 5000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Andina refajo 1.5",
+    "price": 6000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Hit litro",
+    "price": 4000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Soda pool personal",
+    "price": 2000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Speed",
+    "price": 2200,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Cola y pola lata",
+    "price": 3500,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "H2o",
+    "price": 1600,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Amper",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Hatsu tea 250ml",
+    "price": 4800,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Hatsu tea 450ml",
+    "price": 5800,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Jugo nectar caja",
+    "price": 2500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Hatsu soda vidrio personal",
+    "price": 3800,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Club colombia lata dorada",
+    "price": 4500,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Coca cola lata",
+    "price": 3500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Costeña lata",
+    "price": 3000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Limonada mr tea",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Agua gas limon pequeña",
+    "price": 2000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Jugo del valle personal",
+    "price": 2500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Jugo del valle 1.5",
+    "price": 5500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Postobon litro vidrio",
+    "price": 3500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Coca cola litro vidrio",
+    "price": 4000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Tangelo bolsa 250ml",
+    "price": 1000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Postobon 2.5 litros",
+    "price": 6500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Coca cola personal plastica",
+    "price": 3200,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa cuatro personal plastica",
+    "price": 2500,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Gaseosa colaroman plastica personal",
+    "price": 3000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Pedazo de queso",
+    "price": 1500,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Salchichon colanta paquete",
+    "price": 2000,
+    "category": "Carnes frías",
+    "note": ""
+  },
+  {
+    "name": "Coca cola 2 litros",
+    "price": 6000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Pañuelos desechables",
+    "price": 1500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Bolsas de regalo pequeñas",
+    "price": 1200,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Bolsas de regalo mediana",
+    "price": null,
+    "category": "Variedades",
+    "note": "hacer"
+  },
+  {
+    "name": "Bolsas de regalo grande",
+    "price": 2000,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Guantes",
+    "price": null,
+    "category": "Variedades",
+    "note": "ver precio"
+  },
+  {
+    "name": "Manillas tejidas",
+    "price": 3000,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Manilla pepitas",
+    "price": 3500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Manilla caja blanca",
+    "price": 7500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Reloj",
+    "price": 12000,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Labiales",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": "ver precio"
+  },
+  {
+    "name": "Quita esmalte convencional",
+    "price": 2500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Quita esmalte lander",
+    "price": 7500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Peinillas negras",
+    "price": 500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Saca piojo",
+    "price": 600,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Peinilla mojarra",
+    "price": 2500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Limas pequeñas",
+    "price": 500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Limas medianas",
+    "price": 1000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Lima ancha",
+    "price": 1500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Limas grandes",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Cortauñas mediano",
+    "price": null,
+    "category": "Aseo personal",
+    "note": "ver precio"
+  },
+  {
+    "name": "Cortauñas grande",
+    "price": null,
+    "category": "Aseo personal",
+    "note": "ver precio"
+  },
+  {
+    "name": "Palillos",
+    "price": 1000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Esmaltes",
+    "price": 2500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Pañitos humedos pequeñín",
+    "price": 3800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Pañitos winnie",
+    "price": 4800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Pañitos humedos familia",
+    "price": 1600,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Desodorante rollon",
+    "price": 4800,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Muestras de orina",
+    "price": 600,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Jeringas",
+    "price": 1000,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Algodón",
+    "price": 2500,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Yodora crema",
+    "price": 4200,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Cinta pequeña",
+    "price": 1000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Cinta mediana",
+    "price": 2000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Cinta grande",
+    "price": 4500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Cinta aislante",
+    "price": 2000,
+    "category": "Papelería",
+    "note": "ver precio"
+  },
+  {
+    "name": "Cartas poker",
+    "price": 7500,
+    "category": "Variedades",
+    "note": "ver precio"
+  },
+  {
+    "name": "Pilas varta aa",
+    "price": 2900,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Pilas varta aaa",
+    "price": 2900,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Pilas alkalina aa",
+    "price": null,
+    "category": "Variedades",
+    "note": "pedir"
+  },
+  {
+    "name": "Pilas alkalina aaa unidad",
+    "price": 2800,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Pegante instantaneo",
+    "price": 1400,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Esferos retractil",
+    "price": 1200,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Temperas pequeñas",
+    "price": null,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Talonario de rifa",
+    "price": 2200,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Grapas",
+    "price": 500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Huelleros",
+    "price": 4500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Marcadores",
+    "price": 2900,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Silicona liquida",
+    "price": 3000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Colbon grande",
+    "price": 4800,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Silicona barra delgada",
+    "price": 1000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Silicona barra gruesa",
+    "price": 1500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Alcohol pequeño",
+    "price": 3200,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Tajalapiz metalico",
+    "price": 500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Tajalapiz plastico",
+    "price": 1500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Esferos normales",
+    "price": 1000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Lapices",
+    "price": 1000,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Palos de paleta",
+    "price": 50,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Hilos",
+    "price": 500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Cordones pequeños",
+    "price": 500,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Cordones grandes",
+    "price": 2200,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Bombillos",
+    "price": 4800,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Borradores",
+    "price": 1300,
+    "category": "Papelería",
+    "note": ""
+  },
+  {
+    "name": "Tocinetas",
+    "price": 2200,
+    "category": "Carnes frías",
+    "note": ""
+  },
+  {
+    "name": "Torta",
+    "price": 2000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Hojaldras",
+    "price": 1500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Gol mini",
+    "price": 1200,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Gol normal",
+    "price": 1600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Burbu jet",
+    "price": 1300,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Jet caramel",
+    "price": 600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Chocolatina muu",
+    "price": 600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Almendras",
+    "price": 2500,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Jumbo flow xs",
+    "price": 700,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Chokis",
+    "price": 1800,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Jumbo maní pequeña",
+    "price": 1500,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Trident pequeño",
+    "price": 300,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Trident mediano",
+    "price": 1300,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Tumix caja",
+    "price": 1200,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Arequipe tarrito",
+    "price": 2000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Quipitos",
+    "price": 600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Tumix",
+    "price": 200,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Bocadillo de hoja",
+    "price": 600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Bocadillo combinado normal",
+    "price": 1000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Bocadillo arequipe",
+    "price": 1000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Jumbo maní mediana",
+    "price": 4500,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Halls en barra",
+    "price": 2000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Halls pepa",
+    "price": 200,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Pin pop polvo acido",
+    "price": 1000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Chocolatina jet pequeña",
+    "price": 1000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Nucita",
+    "price": 1000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Gomas en bolsa trululu",
+    "price": 2000,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Gomas en bolsa big bom",
+    "price": 1300,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Cigarrillo lm normal",
+    "price": 700,
+    "category": "Cigarrillos",
+    "note": ""
+  },
+  {
+    "name": "Cigarrillo lm mentolado",
+    "price": 1000,
+    "category": "Cigarrillos",
+    "note": ""
+  },
+  {
+    "name": "Cigarrillo belmont",
+    "price": 1000,
+    "category": "Cigarrillos",
+    "note": ""
+  },
+  {
+    "name": "Cigarrillo Marlboro",
+    "price": 1000,
+    "category": "Cigarrillos",
+    "note": ""
+  },
+  {
+    "name": "Bomba normal",
+    "price": 500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Bomba larga",
+    "price": 500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Trompos plasticos",
+    "price": 3000,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Alcancia pequeña",
+    "price": 1500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Alcancia grande",
+    "price": 2500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Tapabocas",
+    "price": 500,
+    "category": "Salud",
+    "note": ""
+  },
+  {
+    "name": "Encendedores",
+    "price": 1000,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Cuchilla minora paquete",
+    "price": 2000,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Carton de rifa",
+    "price": 400,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Lluvia de sobres",
+    "price": 1500,
+    "category": "Variedades",
+    "note": ""
+  },
+  {
+    "name": "Cuchilla minora ojilla",
+    "price": 500,
+    "category": "Aseo personal",
+    "note": ""
+  },
+  {
+    "name": "Libra de arroz",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Avena quaker",
+    "price": 1300,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Avena pancho",
+    "price": 2000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Harina leudante",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Harina maiz blanco",
+    "price": 2500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Harina pan",
+    "price": 2700,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Chocoso",
+    "price": 2500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Chocorramo",
+    "price": 3000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Galleta festival",
+    "price": 1500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Galleta oreo",
+    "price": 1500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Paquetaco ducales",
+    "price": 3500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Paquetaco saltinas",
+    "price": 2300,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Paquete pan cascarita",
+    "price": 2000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Galleta festival pequeña",
+    "price": 1300,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Mr brown",
+    "price": 3800,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Ramo tradicional",
+    "price": 8500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Gala",
+    "price": 2500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Panque",
+    "price": 2500,
+    "category": "Galletas y panadería",
+    "note": "pedir"
+  },
+  {
+    "name": "Tajada de gala",
+    "price": 1500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Rondallas",
+    "price": 600,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Tostadas guadalupe",
+    "price": 3000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Bombombunes colombina",
+    "price": 600,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Bombombum pippop",
+    "price": 500,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Galletas ducales individuales",
+    "price": 1000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Cocosette wafer",
+    "price": 2200,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Cocosette galleta",
+    "price": null,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Milo wafer",
+    "price": 300,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Piazza",
+    "price": 700,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Pirulitos de sal",
+    "price": null,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Roscones",
+    "price": 500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Paquete roscones",
+    "price": 2000,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Anis",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Oregano",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Jengibre",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Nuez moscada",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Clavos",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Canela",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Canela molida",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Aji",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Maiz crispetas",
+    "price": 2000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Tostado",
+    "price": null,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Gelatina frutas",
+    "price": 1000,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Frunas",
+    "price": 500,
+    "category": "Dulces",
+    "note": ""
+  },
+  {
+    "name": "Minichips",
+    "price": 1800,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Zucaritas y similares",
+    "price": 1800,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Galleta tosh",
+    "price": 1500,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Maní la especial",
+    "price": 2000,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Maní moto",
+    "price": null,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "Galleta wafer noel",
+    "price": 800,
+    "category": "Galletas y panadería",
+    "note": ""
+  },
+  {
+    "name": "Aguila lata",
+    "price": 4000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Andina lata",
+    "price": 3000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Caja nectar pequeña",
+    "price": 15000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Monster",
+    "price": 5000,
+    "category": "Bebidas",
+    "note": ""
+  },
+  {
+    "name": "Yogurt bufala",
+    "price": 4800,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Kumis",
+    "price": 3300,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Bonyurt",
+    "price": 5500,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Costeña vidrio",
+    "price": 2000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Avena bolsa",
+    "price": 2200,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Yogurt bolsa",
+    "price": 1800,
+    "category": "Lácteos",
+    "note": ""
+  },
+  {
+    "name": "Avena vaso",
+    "price": 3800,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Milo en caja",
+    "price": 3500,
+    "category": "Despensa",
+    "note": ""
+  },
+  {
+    "name": "Aguila grande",
+    "price": 7000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "Poker grande",
+    "price": 7000,
+    "category": "Cervezas",
+    "note": ""
+  },
+  {
+    "name": "De todito mediano",
+    "price": 8800,
+    "category": "Snacks",
+    "note": ""
+  },
+  {
+    "name": "De todito bolsazo",
+    "price": 5500,
+    "category": "Snacks",
+    "note": ""
+  }
+]

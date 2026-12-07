@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precios de la Tienda</title>
+<meta name="theme-color" content="#1b4fd8">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Precios de la tienda</h1>
+    <div style="display:flex;align-items:center;gap:10px">
+      <span class="conn-dot" id="connDot" title="Conectado"></span>
+      <button class="owner-btn" id="ownerBtn" aria-pressed="false">Modo dueño</button>
+    </div>
+  </header>
+  <main>
+    <section class="view" id="viewPrecios" aria-label="Precios">
+      <div class="search"><input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Buscar: papas margarita, coca cola…" aria-label="Buscar artículo"></div>
+      <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+      <div class="tools" id="ownerTools" hidden>
+        <button class="primary" id="newBtn">+ Nuevo artículo</button>
+        <button id="importBtn">Importar CSV</button>
+        <button id="copyCsvBtn">Copiar CSV</button>
+        <button id="changePinBtn">Cambiar PIN</button>
+        <input type="file" id="csvFile" accept=".csv,.txt,text/csv,text/plain" hidden>
+      </div>
+      <div class="meta"><span id="count"></span><span id="ownerNote"></span></div>
+      <ul class="items" id="items"></ul>
+    </section>
+
+    <section class="view" id="viewLista" aria-label="Pendientes" hidden>
+      <form class="addrow" id="addForm">
+        <input id="todoText" type="text" autocomplete="off" placeholder="Qué falta comprar…" aria-label="Artículo pendiente">
+        <button type="submit">Agregar</button>
+      </form>
+      <ul class="todo" id="todo"></ul>
+      <div class="empty" id="todoEmpty" hidden>Nada pendiente. Toca "+ Faltante" en un artículo o escribe arriba.</div>
+      <div class="listtools" id="listTools">
+        <button id="clearDone">Borrar comprados</button>
+        <button id="copyList">Copiar lista</button>
+      </div>
+    </section>
+  </main>
+  <nav role="tablist" aria-label="Secciones">
+    <button role="tab" id="tabPrecios" aria-selected="true">Precios</button>
+    <button role="tab" id="tabLista" aria-selected="false">Pendientes<span class="badge" id="badge" hidden>0</span></button>
+  </nav>
+</div>
+
+<div class="overlay" id="editOv" hidden>
+  <form class="sheet" id="editForm" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+    <h2 id="editTitle">Artículo</h2>
+    <label class="f" for="fName">Nombre<input id="fName" type="text" autocomplete="off" required></label>
+    <label class="f" for="fPrice">Precio (solo números; vacío si no lo sabes)<input id="fPrice" type="text" inputmode="numeric" autocomplete="off"></label>
+    <label class="f" for="fCat">Categoría<input id="fCat" type="text" list="catList" autocomplete="off"></label>
+    <label class="f" for="fNote">Nota (opcional)<input id="fNote" type="text" autocomplete="off" placeholder="ej.: ver precio, pedir"></label>
+    <datalist id="catList"></datalist>
+    <p class="err" id="editErr" role="alert"></p>
+    <div class="row">
+      <button type="button" id="editCancel">Cancelar</button>
+      <button type="button" class="del" id="editDel" hidden>Borrar</button>
+      <button type="submit" class="go">Guardar</button>
+    </div>
+  </form>
+</div>
+
+<div class="overlay" id="pinOv" hidden>
+  <form class="sheet" id="pinForm" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+    <h2 id="pinTitle">Modo dueño</h2>
+    <label class="f" for="pinIn">PIN<input id="pinIn" type="password" inputmode="numeric" autocomplete="off" maxlength="8"></label>
+    <p class="err" id="pinErr" role="alert"></p>
+    <div class="row">
+      <button type="button" id="pinCancel">Cancelar</button>
+      <button type="submit" class="go">Entrar</button>
+    </div>
+  </form>
+</div>
+
+<div class="overlay" id="changePinOv" hidden>
+  <form class="sheet" id="changePinForm" role="dialog" aria-modal="true" aria-labelledby="changePinTitle">
+    <h2 id="changePinTitle">Cambiar PIN</h2>
+    <label class="f" for="newPinIn">Nuevo PIN<input id="newPinIn" type="password" inputmode="numeric" autocomplete="off" maxlength="8" required></label>
+    <label class="f" for="newPinIn2">Repite el nuevo PIN<input id="newPinIn2" type="password" inputmode="numeric" autocomplete="off" maxlength="8" required></label>
+    <p class="err" id="changePinErr" role="alert"></p>
+    <div class="row">
+      <button type="button" id="changePinCancel">Cancelar</button>
+      <button type="submit" class="go">Guardar</button>
+    </div>
+  </form>
+</div>
+
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase-client.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
