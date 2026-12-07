@@ -13,6 +13,10 @@
 /* Netlify inyecta este iframe flotante en el plan gratuito; tapaba los botones
    de "Precios"/"Pendientes" en la parte inferior de la pantalla. */
 #nl-badge-frame{display:none!important}
+/* El atributo "hidden" debe ganarle a cualquier display:flex/grid de una clase
+   (p.ej. .tools, .chips): misma especificidad que el estilo del navegador para
+   [hidden], y sin esto el elemento se queda visible aunque este "hidden". */
+[hidden]{display:none!important}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.35;-webkit-tap-highlight-color:transparent}
