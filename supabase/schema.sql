@@ -22,6 +22,12 @@ alter table public.items enable row level security;
 drop policy if exists items_select_all on public.items;
 create policy items_select_all on public.items for select using (true);
 
+-- RLS por si sola no basta: Supabase no concede privilegios por defecto,
+-- hay que otorgarlos explicitamente (si no, PostgREST responde 401/42501
+-- "permission denied for table items" aunque la politica diga "using (true)").
+grant usage on schema public to anon, authenticated;
+grant select on public.items to anon, authenticated;
+
 -- No se permiten insert/update/delete directos desde el cliente.
 -- Toda escritura pasa por las funciones RPC de abajo, que verifican el PIN.
 
@@ -39,6 +45,8 @@ alter table public.pendientes enable row level security;
 -- Libre para cualquiera: no requiere PIN (lo puede usar cualquiera que atienda).
 drop policy if exists pendientes_all on public.pendientes;
 create policy pendientes_all on public.pendientes for all using (true) with check (true);
+
+grant select, insert, update, delete on public.pendientes to anon, authenticated;
 
 -- ---------- PIN del dueno ----------
 create table if not exists public.owner_config (
